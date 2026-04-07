@@ -6,6 +6,8 @@ import threading
 import urllib.request
 import os
 
+
+
 import mediapipe as mp
 from mediapipe.tasks import python as mp_python
 from mediapipe.tasks.python import vision as mp_vision
