@@ -1,2 +1,0 @@
-pip install mediapipe opencv-python pygame numpy
-python haydovchi_monitoring.py
